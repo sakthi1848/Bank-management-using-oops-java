@@ -2,8 +2,9 @@
 
 A menu-driven Java OOP application supporting account creation, duplicate ID prevention, deposits, withdrawals, and account summaries.
 
-## 🔗 Repository & Quick Links
+## 🚀 Live Demo & Repository
 
+- **Live URL:** https://sakthi1848.github.io/Bank-management-using-oops-java/
 - **Repository:** https://github.com/sakthi1848/Bank-management-using-oops-java
 - **Main Source File:** [Main.java](https://github.com/sakthi1848/Bank-management-using-oops-java/blob/main/Main.java)
 - **Author Profile:** https://github.com/sakthi1848
@@ -19,11 +20,16 @@ A menu-driven Java OOP application supporting account creation, duplicate ID pre
 | # | File | Language | Description |
 | --- | --- | --- | --- |
 | 1 | [Main.java](https://github.com/sakthi1848/Bank-management-using-oops-java/blob/main/Main.java) | Java | BankAccountRecord model and menu-driven management system |
+| 2 | [index.html](https://github.com/sakthi1848/Bank-management-using-oops-java/blob/main/index.html) | HTML5 / CSS3 / JS | Interactive browser demo & simulator |
 
 ## 🛠️ Repository Structure
 
 ```text
 Bank-management-using-oops-java/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── index.html
 ├── Main.java
 └── README.md
 ```
@@ -42,6 +48,11 @@ java Main
 - Java
 - OOP (Encapsulation)
 - Collections (`ArrayList`)
+
+## ⚙️ Deployment
+
+- **Entry Point (`index.html`):** Interactive web simulation served at https://sakthi1848.github.io/Bank-management-using-oops-java/
+- **GitHub Pages Workflow (`.github/workflows/deploy.yml`):** Automatically deploys the static web demo to GitHub Pages on every push to `main`.
 
 ## 👤 Author
 
